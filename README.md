@@ -31,10 +31,6 @@ This repository contains beginner-friendly Python programs covering the fundamen
 ## ✅ Requirements
 - Python 3.x installed on your system.
 
-## 📌 Next Steps
-- Add topics like **operators, strings, control flow, loops, functions, OOP, and modules**.
-- Create practice exercises for each concept.
-
 ---
 
 ✨ Happy Coding!
